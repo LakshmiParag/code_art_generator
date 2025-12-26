@@ -12,6 +12,24 @@ def triangle_pattern(size, symbol="*"):
 
 triangle_pattern(5)
 
+#Diamond Pattern
+def diamond_pattern(size, symbol="*"):
+    # top half
+    for i in range(size):
+        spaces = " " * (size - i - 1)
+        stars = symbol * (2 * i + 1)
+        print(spaces + stars)
+
+    # bottom half
+    for i in range(size - 2, -1, -1):
+        spaces = " " * (size - i - 1)
+        stars = symbol * (2 * i + 1)
+        print(spaces + stars)
+
+
+diamond_pattern(5)
+
+
 
 
     
